@@ -8,6 +8,8 @@
 - Texturas traducidas: habilidades, menú de objetos y hechizos, ficha de personaje (atributos, estados, elementos, clases), cabeceras de grupo, eventos, trampas e informe, botones del título.
 - Abreviaturas de clase en español (Gue, Mag, Cle, Lad, Alq, Cri, Obi, Gua, Gla, Rom, SAC, Inv, Val, Sen, SAM, NIN) y alineamiento B/N/M.
 - Línea "Traducción: Glutenkill" en el título.
+- Nombre de Miria traducido en la etiqueta del diálogo de la taberna.
+- Botones del título (estados verde y gris) limpios, conservando degradado y colores.
 
 ### Abreviaturas por límite de campo
 
@@ -16,5 +18,4 @@ Los textos de las tablas tienen la longitud del japonés original, así que algu
 ### Pendiente
 
 - Pantalla LOADING.
-- Limpieza de los botones del título en estado gris.
 - Nombres de arma abreviados.

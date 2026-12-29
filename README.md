@@ -30,7 +30,6 @@ El repositorio no incluye el juego ni ninguna ISO.
 - La pantalla **LOADING** sigue en inglés.
 - Algunos nombres de arma de una sola letra japonesa están abreviados a 2 letras, porque el campo original no admite más.
 - Algunos nombres de objeto y de raza están abreviados por el tamaño de sus campos (ver `CAMBIOS.md`).
-- Los botones del título en estado gris pueden conservar algo de suciedad alrededor del texto.
 - Los nombres de héroe con letras latinas largas pueden pisarse en la franja inferior. El teclado del juego solo ofrece kana, y con nombres cortos no ocurre.
 - Algunos textos pueden quedar sin traducir o sin ajustar. Se agradecen avisos con captura.
 
