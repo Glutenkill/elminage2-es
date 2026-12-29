@@ -1,5 +1,14 @@
 # Cambios
 
+## v0.2 beta
+
+- Menú de opciones (Start): cajas de etiquetas y valores rehechas 1:1 con el original (bordes, adornos, anillos y degradados), sin restos del japonés.
+- Cabecera de nombre de lugar (arriba a la derecha) ajustada para que no se corte ni quede pegada al borde.
+- Cadenas sueltas del ejecutable traducidas: ficha, tienda, guardado, mapa.
+- Nombres de monstruos revisados; etiqueta "Nom." en la ficha; botones "Ver HP/AC" limpios.
+- Corregidos "Acces." y "golpe/s!" y varios restos de píxeles en botones.
+- Los nombres de héroe en la barra de grupo vuelven a mostrarse correctamente.
+
 ## v0.1 beta
 
 - Primera versión pública.
